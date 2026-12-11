@@ -1,0 +1,5 @@
+aging_bucket,open_balance,expected_collection_30d
+1-30 days,37492.63,29244.23
+31-60 days,25379.29,13197.23
+61-90 days,30446.22,8524.94
+Current,25368.81,23339.31

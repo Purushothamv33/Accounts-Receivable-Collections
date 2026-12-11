@@ -1,0 +1,80 @@
+invoice_id,customer_id,invoice_date,due_date,invoice_amount,business_unit,paid,days_overdue,aging_bucket,priority_score,expected_collection_30d,recommended_action
+INV0091,CU025,2026-08-20,2026-09-04,3042.54,Software,False,88,61-90 days,81.0,851.91,Escalate to account owner
+INV0051,CU049,2026-08-12,2026-09-11,2850.08,Services,False,81,61-90 days,75.9,798.02,Escalate to account owner
+INV0175,CU047,2026-08-04,2026-09-03,1639.74,Services,False,89,61-90 days,73.4,459.13,Escalate to account owner
+INV0215,CU044,2026-08-09,2026-09-08,1895.63,Consulting,False,84,61-90 days,72.4,530.78,Escalate to account owner
+INV0117,CU041,2026-08-16,2026-09-15,2324.11,Software,False,77,61-90 days,71.4,650.75,Escalate to account owner
+INV0205,CU014,2026-08-14,2026-09-13,2027.08,Wholesale,False,79,61-90 days,70.4,567.58,Escalate to account owner
+INV0219,CU040,2026-08-27,2026-09-26,2977.31,Consulting,False,66,61-90 days,69.5,833.65,Escalate to account owner
+INV0007,CU011,2026-09-08,2026-10-08,4542.35,Services,False,54,31-60 days,67.0,2362.02,Call and confirm payment date
+INV0023,CU058,2026-08-24,2026-09-23,2050.33,Wholesale,False,69,61-90 days,65.9,574.09,Escalate to account owner
+INV0100,CU008,2026-08-17,2026-09-16,1343.14,Wholesale,False,76,61-90 days,60.3,376.08,Escalate to account owner
+INV0199,CU004,2026-08-15,2026-09-29,1611.64,Services,False,63,61-90 days,58.8,451.26,Escalate to account owner
+INV0010,CU023,2026-09-03,2026-10-18,2850.84,Services,False,44,31-60 days,57.9,1482.44,Call and confirm payment date
+INV0089,CU007,2026-08-25,2026-09-09,1027.83,Software,False,83,61-90 days,57.7,287.79,Escalate to account owner
+INV0152,CU003,2026-08-16,2026-09-15,1044.61,Services,False,77,61-90 days,55.2,292.49,Escalate to account owner
+INV0146,CU053,2026-09-03,2026-10-18,2210.86,Consulting,False,44,31-60 days,54.4,1149.65,Call and confirm payment date
+INV0136,CU057,2026-08-07,2026-09-06,760.23,Consulting,False,86,61-90 days,53.1,212.86,Escalate to account owner
+INV0008,CU027,2026-10-04,2026-11-03,4484.54,Software,False,28,1-30 days,53.0,3497.94,Send payment reminder
+INV0110,CU045,2026-10-04,2026-11-03,3598.27,Services,False,28,1-30 days,52.0,2806.65,Send payment reminder
+INV0054,CU031,2026-09-04,2026-10-04,1312.94,Consulting,False,58,31-60 days,49.8,682.73,Call and confirm payment date
+INV0126,CU013,2026-08-31,2026-09-30,1140.88,Consulting,False,62,61-90 days,49.7,319.45,Escalate to account owner
+INV0002,CU008,2026-10-01,2026-10-31,2362.4,Consulting,False,31,31-60 days,48.9,1228.45,Call and confirm payment date
+INV0172,CU043,2026-09-18,2026-10-18,1611.31,Consulting,False,44,31-60 days,48.8,837.88,Call and confirm payment date
+INV0049,CU036,2026-09-26,2026-10-26,1774.49,Consulting,False,36,31-60 days,47.9,922.73,Call and confirm payment date
+INV0106,CU053,2026-11-03,2026-11-18,4529.86,Software,False,13,1-30 days,46.0,3533.29,Send payment reminder
+INV0160,CU037,2026-10-09,2026-11-08,2492.41,Consulting,False,23,1-30 days,45.9,1944.08,Send payment reminder
+INV0148,CU038,2026-08-24,2026-09-23,870.09,Wholesale,False,69,61-90 days,45.6,243.63,Escalate to account owner
+INV0156,CU021,2026-08-19,2026-09-18,676.66,Software,False,74,61-90 days,45.6,189.46,Escalate to account owner
+INV0036,CU007,2026-09-23,2026-10-23,1485.4,Services,False,39,31-60 days,44.8,772.41,Call and confirm payment date
+INV0055,CU026,2026-08-19,2026-09-18,616.31,Services,False,74,61-90 days,43.6,172.57,Escalate to account owner
+INV0218,CU007,2026-10-17,2026-11-01,1626.16,Wholesale,False,30,1-30 days,43.4,1268.4,Send payment reminder
+INV0177,CU017,2026-08-05,2026-09-19,586.85,Services,False,73,61-90 days,42.1,164.32,Escalate to account owner
+INV0231,CU007,2026-09-29,2026-10-29,1396.6,Consulting,False,33,31-60 days,40.8,726.23,Call and confirm payment date
+INV0123,CU036,2026-09-04,2026-10-19,1165.24,Consulting,False,43,31-60 days,40.7,605.92,Call and confirm payment date
+INV0217,CU033,2026-09-12,2026-10-27,1345.36,Services,False,35,31-60 days,40.3,699.59,Call and confirm payment date
+INV0020,CU028,2026-09-17,2026-10-17,1093.65,Consulting,False,45,31-60 days,40.2,568.7,Call and confirm payment date
+INV0116,CU052,2026-10-07,2026-10-22,1178.39,Services,False,40,31-60 days,39.7,612.76,Call and confirm payment date
+INV0167,CU046,2026-08-16,2026-09-15,430.75,Consulting,False,77,61-90 days,39.5,120.61,Escalate to account owner
+INV0141,CU030,2026-11-06,2026-12-06,3667.91,Wholesale,False,0,Current,38.5,3374.48,Monitor due date
+INV0013,CU058,2026-08-22,2026-09-21,511.12,Wholesale,False,71,61-90 days,38.5,143.11,Escalate to account owner
+INV0004,CU059,2026-10-18,2026-11-02,1381.86,Wholesale,False,29,1-30 days,38.3,1077.85,Send payment reminder
+INV0138,CU055,2026-08-29,2026-09-28,594.03,Consulting,False,64,61-90 days,38.1,166.33,Escalate to account owner
+INV0059,CU038,2026-11-08,2026-12-08,3154.73,Services,False,0,Current,37.5,2902.35,Monitor due date
+INV0198,CU049,2026-10-11,2026-11-10,1540.37,Wholesale,False,21,1-30 days,36.8,1201.49,Send payment reminder
+INV0239,CU044,2026-10-06,2026-11-05,1381.66,Services,False,26,1-30 days,36.3,1077.69,Send payment reminder
+INV0011,CU059,2026-11-15,2026-12-15,2569.87,Wholesale,False,0,Current,34.9,2364.28,Monitor due date
+INV0014,CU042,2026-09-09,2026-09-24,425.26,Software,False,68,61-90 days,34.5,119.07,Escalate to account owner
+INV0035,CU012,2026-11-11,2026-11-26,2111.25,Software,False,5,1-30 days,34.4,1646.78,Send payment reminder
+INV0170,CU025,2026-11-19,2027-01-03,2410.43,Software,False,0,Current,33.9,2217.6,Monitor due date
+INV0221,CU011,2026-10-15,2026-11-14,1482.23,Services,False,17,1-30 days,33.3,1156.14,Send payment reminder
+INV0114,CU058,2026-09-30,2026-11-14,1321.0,Services,False,17,1-30 days,29.8,1030.38,Send payment reminder
+INV0058,CU019,2026-11-24,2027-01-08,1669.88,Consulting,False,0,Current,29.4,1536.29,Monitor due date
+INV0190,CU038,2026-10-31,2026-11-30,1618.37,Services,False,1,1-30 days,28.3,1262.33,Send payment reminder
+INV0034,CU014,2026-09-16,2026-10-16,581.42,Consulting,False,46,31-60 days,28.1,302.34,Call and confirm payment date
+INV0131,CU029,2026-10-28,2026-11-27,1524.44,Wholesale,False,4,1-30 days,27.8,1189.06,Send payment reminder
+INV0173,CU031,2026-10-26,2026-11-10,1087.85,Wholesale,False,21,1-30 days,27.7,848.52,Send payment reminder
+INV0155,CU037,2026-10-06,2026-11-05,915.23,Services,False,26,1-30 days,25.2,713.88,Send payment reminder
+INV0185,CU008,2026-09-20,2026-10-20,468.04,Software,False,42,31-60 days,23.5,243.38,Call and confirm payment date
+INV0045,CU030,2026-10-09,2026-11-08,902.45,Consulting,False,23,1-30 days,23.1,703.91,Send payment reminder
+INV0201,CU039,2026-11-07,2026-12-22,1340.77,Services,False,0,Current,21.8,1233.51,Monitor due date
+INV0181,CU001,2026-10-19,2026-11-18,1009.17,Consulting,False,13,1-30 days,20.7,787.15,Send payment reminder
+INV0081,CU020,2026-11-07,2026-12-07,1296.01,Wholesale,False,0,Current,20.3,1192.33,Monitor due date
+INV0115,CU048,2026-11-16,2026-12-16,1128.13,Wholesale,False,0,Current,18.2,1037.88,Monitor due date
+INV0039,CU060,2026-10-05,2026-11-04,522.21,Wholesale,False,27,1-30 days,17.0,407.32,Send payment reminder
+INV0074,CU040,2026-10-28,2026-11-12,621.38,Software,False,19,1-30 days,16.6,484.68,Send payment reminder
+INV0053,CU027,2026-10-30,2026-11-29,1013.97,Consulting,False,2,1-30 days,16.2,790.9,Send payment reminder
+INV0109,CU012,2026-10-19,2026-11-18,711.82,Wholesale,False,13,1-30 days,16.1,555.22,Send payment reminder
+INV0107,CU056,2026-10-15,2026-11-14,652.07,Consulting,False,17,1-30 days,16.1,508.61,Send payment reminder
+INV0212,CU021,2026-11-09,2026-12-09,1023.97,Wholesale,False,0,Current,15.7,942.05,Monitor due date
+INV0134,CU033,2026-11-26,2026-12-11,1013.75,Consulting,False,0,Current,14.7,932.65,Monitor due date
+INV0072,CU040,2026-11-26,2027-01-10,1008.72,Consulting,False,0,Current,13.7,928.02,Monitor due date
+INV0033,CU054,2026-11-03,2026-12-03,987.09,Services,False,0,Current,13.2,908.12,Monitor due date
+INV0232,CU027,2026-11-26,2026-12-26,978.76,Consulting,False,0,Current,12.7,900.46,Monitor due date
+INV0143,CU028,2026-11-16,2026-12-31,813.16,Services,False,0,Current,10.6,748.11,Monitor due date
+INV0144,CU036,2026-10-19,2026-11-18,533.21,Services,False,13,1-30 days,10.6,415.9,Send payment reminder
+INV0220,CU056,2026-11-07,2026-12-07,677.44,Consulting,False,0,Current,9.1,623.24,Monitor due date
+INV0090,CU053,2026-11-15,2026-12-15,653.68,Software,False,0,Current,8.1,601.39,Monitor due date
+INV0226,CU011,2026-11-14,2026-12-14,537.79,Software,False,0,Current,4.6,494.77,Monitor due date
+INV0184,CU029,2026-11-11,2026-11-26,430.85,Wholesale,False,5,1-30 days,4.0,336.06,Send payment reminder
+INV0192,CU054,2026-11-23,2026-12-23,436.72,Services,False,0,Current,2.0,401.78,Monitor due date
